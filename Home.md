@@ -1,3 +1,19 @@
+- 구현목록
+
+https://www.notion.so/Monster-In-Dungeon-2b33868819bd8054b73acf4cb7770dad?source=copy_link
+
+- PM
+
+https://docs.google.com/spreadsheets/d/1Pxx492ShtCMes-aSag2Kz1uVW0LkX-cJvCILTV1aCbY/edit?usp=sharing
+
+- 노션
+
+https://www.notion.so/IN-2ae78241b19b8075920bf27c94c423bc
+
+- 발표자료
+
+https://www.canva.com/design/DAG6cIfrjOM/aTlS-LNQFn96ElXskbCK1A/edit?ui=eyJBIjp7fX0
+
 ```
 03_Scripts/
 ├── Core/
